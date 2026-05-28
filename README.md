@@ -8,13 +8,17 @@ Agentic Travel Planner is designed to simplify trip planning by generating detai
 
 ## Screenshots
 
-### Home / Input Interface
+### Input Interface
 
-![Agentic Travel Planner Screenshot 1](screenshot1.png)
+![Agentic Travel Planner Screenshot 1](screenshots/screenshot1.png)
 
-### Generated Travel Plan
+### Travel Planning Output
 
-![Agentic Travel Planner Screenshot 2](screenshot2.png)
+![Agentic Travel Planner Screenshot 2](screenshots/screenshot2.png)
+
+### Generated Itinerary / Export View
+
+![Agentic Travel Planner Screenshot 3](screenshots/screenshot3.png)
 
 ## Features
 
